@@ -1,0 +1,117 @@
+﻿@{
+    ViewData["Title"] = "Danh sách lớp chưa có giáo viên";
+    var teacherId = ViewBag.TeacherId;
+}
+
+<div class="container py-4">
+    <h2>➕ Chọn lớp để nhận</h2>
+    <a asp-controller="Teacher" asp-action="Dashboard" class="btn btn-secondary btn-sm mb-3">⬅️ Quay lại</a>
+
+    <div class="mb-3 d-flex align-items-center gap-2">
+        <label class="form-label mb-0">Chọn môn học:</label>
+        <select id="subjectSelect" class="form-select form-select-sm" style="width:200px;">
+            <option value="">-- Tất cả --</option>
+        </select>
+        <button id="filterBtn" class="btn btn-primary btn-sm">🔍 Lọc</button>
+    </div>
+
+    <ul class="list-group" id="classList">
+        <li class="list-group-item">Đang tải danh sách lớp...</li>
+    </ul>
+</div>
+
+@section Scripts {
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function() {
+    const teacherId = @teacherId;
+    const apiBase = 'https://localhost:7074/odata'; // backend project riêng
+
+    // --- Load Subjects vào combobox ---
+    function loadSubjects() {
+        $.get(`${apiBase}/SubjectApi`)
+        .done(function(data) {
+            const subjects = data.value || data; // OData trả về .value
+            subjects.forEach(s => {
+                $('#subjectSelect').append(`<option value="${s.subjectId}">${s.subjectName}</option>`);
+            });
+        })
+        .fail(function(err) {
+            console.error('Error loading subjects', err);
+        });
+    }
+
+    // --- Load Classes chưa có giáo viên ---
+           function loadClasses(subjectId = '') {
+            let url = `${apiBase}/TeacherApi/available-classes`;
+
+            // Nếu có chọn môn học → thêm $filter vào URL OData
+            if (subjectId) {
+                // Lọc theo subjectId (giả sử property trên model là subject/subjectId)
+                url += `?$filter=subject/subjectId eq ${subjectId}`;
+            }
+
+            $.get(url)
+            .done(function(data) {
+                const classes = data.value || data;
+
+                if (classes.length > 0) {
+                    const html = classes.map(c => `
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <div>
+                                <strong>${c.classCode}</strong> - ${c.subject?.subjectName || ''}<br>
+                                Từ: ${c.startDate ? new Date(c.startDate).toLocaleDateString() : ''} → ${c.endDate ? new Date(c.endDate).toLocaleDateString() : ''}<br>
+                                Thứ: ${[c.daySlot1, c.daySlot2].filter(d => d).join(', ')}<br>
+                                🕒 ${c.classSessions && c.classSessions.length > 0
+                                    ? `${c.classSessions[0].startTime} - ${c.classSessions[0].endTime}`
+                                    : ''}
+                            </div>
+                            <div>
+                                <button class="btn btn-success btn-sm assignClassBtn" data-classid="${c.classId}">✅ Nhận lớp</button>
+                            </div>
+                        </li>
+                    `).join('');
+                    $('#classList').html(html);
+                } else {
+                    $('#classList').html('<li class="list-group-item text-muted">Không có lớp nào.</li>');
+                }
+            })
+            .fail(function(err) {
+                console.error('Error loading classes', err);
+                $('#classList').html('<li class="list-group-item text-danger">Lỗi tải danh sách lớp</li>');
+            });
+        }
+
+
+            $(document).on('click', '.assignClassBtn', function() {
+            const classId = $(this).data('classid');
+
+            $.ajax({
+                url: `${apiBase}/TeacherApi/accept-class`,
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({ teacherId: teacherId, classId: classId }),
+                success: function(resp) {
+                    alert(resp.message); // backend trả message thành công
+                    loadClasses($('#subjectSelect').val());
+                },
+                error: function(xhr) {
+                    const msg = xhr.responseJSON?.message || 'Lỗi khi nhận lớp';
+                    alert('❌ ' + msg);
+                }
+            });
+        });
+
+
+    // --- Filter button ---
+    $('#filterBtn').click(function() {
+        const subjectId = $('#subjectSelect').val();
+        loadClasses(subjectId);
+    });
+
+    // --- Init ---
+    loadSubjects();
+    loadClasses();
+});
+</script>
+}

@@ -1,0 +1,126 @@
+﻿@{
+    ViewData["Title"] = "Quản lý Môn học";
+}
+
+<div class="container py-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="mb-4 text-center text-warning">📚 Quản lý Môn học</h2>
+
+        <div id="messageBox" class="alert text-center d-none"></div>
+
+        <div class="mb-3 d-flex justify-content-between">
+            <a class="btn btn-outline-secondary" href="/Admin">
+                <i class="bi bi-arrow-left"></i> Quay lại
+            </a>
+            <a class="btn btn-success" href="/Admin/CreateSubject">
+                <i class="bi bi-plus-circle"></i> Thêm mới
+            </a>
+        </div>
+
+        <!-- 🔍 Search chung -->
+        <div class="mb-3">
+            <input type="text" id="searchKeyword" class="form-control" placeholder="Nhập mã hoặc tên môn học..." />
+        </div>
+
+        <table class="table table-bordered table-hover" id="subjectTable">
+            <thead class="table-warning">
+                <tr>
+                    <th>ID</th>
+                    <th>Mã môn học</th>
+                    <th>Tên môn học</th>
+                    <th>Trạng thái</th>
+                    <th class="text-center">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Dữ liệu sẽ load bằng AJAX -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            const apiUrl = "https://localhost:7074/odata/SubjectApi";
+            const messageBox = $("#messageBox");
+
+               function loadSubjects(keyword = "") {
+            let url = apiUrl;
+            if (keyword) {
+                const safeKeyword = encodeURIComponent(keyword);
+                // Lưu ý: dấu %27 là encoding của dấu nháy đơn '
+                url += `?$filter=contains(subjectName,%27${safeKeyword}%27) or contains(subjectCode,%27${safeKeyword}%27)`;
+            }
+
+            $.ajax({
+                url: url,
+                type: "GET",
+                success: function(data) {
+                    const subjects = data.value || data;
+                    const tbody = $("#subjectTable tbody");
+                    tbody.empty();
+                    if (subjects.length === 0) {
+                        tbody.append('<tr><td colspan="5" class="text-center text-muted">⚠️ Không có dữ liệu</td></tr>');
+                        return;
+                    }
+                    subjects.forEach(s => {
+                        tbody.append(`
+                            <tr>
+                                <td>${s.subjectId}</td>
+                                <td>${s.subjectCode}</td>
+                                <td>${s.subjectName}</td>
+                                <td>${s.status}</td>
+                                <td class="text-center">
+                                    <a class="btn btn-sm btn-primary" href="/Admin/EditSubject/${s.subjectId}">Sửa</a>
+                                    <button class="btn btn-sm btn-danger btn-delete" data-id="${s.subjectId}">Xóa</button>
+                                </td>
+                            </tr>
+                        `);
+                    });
+                },
+                error: function(xhr) {
+                    $("#messageBox")
+                        .removeClass("d-none alert-success")
+                        .addClass("alert alert-danger")
+                        .text("❌ Lỗi khi tải dữ liệu: " + xhr.responseText);
+                }
+            });
+        }
+
+
+        
+
+
+            // Load lần đầu
+            loadSubjects();
+
+            // Xử lý tìm kiếm
+            $("#searchKeyword").on("input", function() {
+                const keyword = $(this).val().trim();
+                loadSubjects(keyword);
+            });
+
+            // Xóa môn học bằng AJAX
+            $(document).on("click", ".btn-delete", function() {
+                if (!confirm("Bạn có chắc muốn xóa môn học này?")) return;
+                const id = $(this).data("id");
+                $.ajax({
+                    url: `${apiUrl}(${id})`,
+                    type: "DELETE",
+                    success: function() {
+                        messageBox.removeClass("d-none alert-danger")
+                                  .addClass("alert alert-success")
+                                  .text("✅ Xóa thành công!");
+                        loadSubjects($("#searchKeyword").val().trim());
+                    },
+                    error: function(xhr) {
+                        messageBox.removeClass("d-none alert-success")
+                                  .addClass("alert alert-danger")
+                                  .text("❌ Lỗi khi xóa: " + xhr.responseText);
+                    }
+                });
+            });
+        });
+    </script>
+}

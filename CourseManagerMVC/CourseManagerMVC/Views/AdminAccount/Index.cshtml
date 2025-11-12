@@ -1,0 +1,227 @@
+﻿@model List<CourseManagerMVC.Models.Account>
+
+@{
+    ViewData["Title"] = "Quản lý tài khoản";
+}
+
+<div class="container py-4">
+    <h2 class="mb-4 text-center text-primary">👤 Quản lý tài khoản</h2>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-info text-center">
+            @TempData["Message"]
+        </div>
+    }
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <form method="get" asp-action="Index" id="searchForm" class="d-flex gap-2">
+            <!-- Search theo tên -->
+            <input type="text" name="keyword" value="@Context.Request.Query["keyword"]"
+                   class="form-control" placeholder="🔍 Tìm theo tên..." />
+
+            <!-- Lọc theo Role -->
+            <select name="role" class="form-select" onchange="this.form.submit()">
+                <option value="">-- Vai trò --</option>
+                <option value="1" selected="@(Context.Request.Query["role"] == "1")">Admin</option>
+                <option value="2" selected="@(Context.Request.Query["role"] == "2")">Giáo viên</option>
+                <option value="3" selected="@(Context.Request.Query["role"] == "3")">Học viên</option>
+            </select>
+
+
+            <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+        </form>
+
+        <div>
+            <a class="btn btn-success" href="/AdminAccount/Create">➕ Thêm tài khoản cho giáo viên</a>
+            <a class="btn btn-outline-secondary" href="/Admin">
+                <i class="bi bi-arrow-left"></i> Quay lại
+            </a>
+        </div>
+    </div>
+
+    <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Tên đăng nhập</th>
+                <th>Họ tên</th>
+                <th>SĐT</th>
+                <th>Ngày sinh</th>
+                <th>Vai trò</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var acc in Model)
+            {
+                <tr>
+                    <td>@acc.AccountId</td>
+                    <td>@acc.AccountName</td>
+                    <td>@acc.UserName</td>
+                    <td>@acc.UserPhone</td>
+                    <td>@(acc.Dob.HasValue ? acc.Dob.Value.ToString("dd/MM/yyyy") : "")</td>
+                    <td>
+                        @switch (acc.UserRole)
+                        {
+                            case 1:
+                                <span class="badge bg-danger">Admin</span>; break;
+                            case 2:
+                                <span class="badge bg-primary">Giáo viên</span>; break;
+                            case 3:
+                                <span class="badge bg-success">Học viên</span>; break;
+                        }
+                    </td>
+                    <td>
+                        @switch (acc.Status)
+                        {
+                            case 0:
+                                <span class="badge bg-danger">Hoạt động</span>; break;
+                            case 1:
+                                <span class="badge bg-primary">Không hoạt động</span>
+                                ; break;
+                            case 2:
+                                <span class="badge bg-warning">Bị cấm</span>; break;
+                        }
+                    </td>
+                    <td>
+                        <a asp-action="Update" asp-route-id="@acc.AccountId" class="btn btn-sm btn-warning">✏️</a>
+                        <form asp-action="Delete" asp-route-id="@acc.AccountId" method="post" style="display:inline">
+                            <button class="btn btn-sm btn-danger" onclick="return confirm('Xóa tài khoản này?')">🗑️</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+
+            function loadAccounts(keyword = "", role = "") {
+                let baseUrl = "https://localhost:7074/odata/AccountApi";
+                let url = baseUrl;
+                const filters = [];
+
+                if (keyword) filters.push(`contains(UserName,'${keyword}')`);
+                if (role) filters.push(`UserRole eq ${role}`);
+
+                if (filters.length > 0) url += `?$filter=${filters.join(' and ')}`;
+
+                console.log("🛰️ Request:", url);
+
+                $.ajax({
+                    url: url,
+                    type: "GET",
+                    contentType: "application/json",
+                    success: function (data) {
+                        renderTable(data.value || data);
+                    },
+                    error: function (xhr) {
+                        console.error("⚠️ Lỗi:", xhr);
+                        alert("⚠️ Không tải được dữ liệu (HTTP " + xhr.status + ")");
+                    }
+                });
+            }
+
+            function renderTable(accounts) {
+                const tbody = $("table tbody");
+                tbody.empty();
+
+                if (!accounts || accounts.length === 0) {
+                    tbody.append(`<tr><td colspan="8" class="text-center text-muted">Không có kết quả nào</td></tr>`);
+                    return;
+                }
+
+                accounts.forEach(acc => {
+                    const dob = acc.dob ? new Date(acc.dob) : null;
+                    const dobStr = dob ? ("0" + dob.getDate()).slice(-2) + "/" +
+                                           ("0" + (dob.getMonth() + 1)).slice(-2) + "/" +
+                                           dob.getFullYear() : "";
+
+                    const row = `
+                        <tr>
+                            <td>${acc.accountId}</td>
+                            <td>${acc.accountName}</td>
+                            <td>${acc.userName}</td>
+                            <td>${acc.userPhone ?? ""}</td>
+                            <td>${dobStr}</td>
+                            <td>${renderRole(acc.userRole)}</td>
+                            <td>${renderStatus(acc.status)}</td>
+                            <td>
+                                <button class="btn btn-sm btn-warning btn-edit" data-id="${acc.accountId}">✏️</button>
+                                <button class="btn btn-sm btn-danger btn-delete" data-id="${acc.accountId}">🗑️</button>
+                            </td>
+                        </tr>`;
+                    tbody.append(row);
+                });
+            }
+
+            function renderRole(role) {
+                switch (role) {
+                    case 1: return '<span class="badge bg-danger">Admin</span>';
+                    case 2: return '<span class="badge bg-primary">Giáo viên</span>';
+                    case 3: return '<span class="badge bg-success">Học viên</span>';
+                    default: return '';
+                }
+            }
+
+            function renderStatus(status) {
+                switch (status) {
+                    case 0: return '<span class="badge bg-success">Hoạt động</span>';
+                    case 1: return '<span class="badge bg-secondary">Không hoạt động</span>';
+                    case 2: return '<span class="badge bg-warning">Bị cấm</span>';
+                    default: return '';
+                }
+            }
+
+            // Filter form
+            $("#searchForm").on("submit", function (e) {
+                e.preventDefault();
+                const keyword = $("input[name='keyword']").val().trim();
+                const role = $("select[name='role']").val();
+                loadAccounts(keyword, role);
+            });
+
+            $("select[name='role']").on("change", function () {
+                const keyword = $("input[name='keyword']").val().trim();
+                const role = $(this).val();
+                loadAccounts(keyword, role);
+            });
+
+            // Delete
+            $(document).on("click", ".btn-delete", function () {
+                const id = $(this).data("id");
+                if (!confirm("Xóa tài khoản này?")) return;
+
+                $.ajax({
+                    url: `https://localhost:7074/odata/AccountApi(${id})`,
+                    type: "DELETE",
+                    success: function () {
+                        alert("✅ Xóa thành công");
+                        const keyword = $("input[name='keyword']").val().trim();
+                        const role = $("select[name='role']").val();
+                        loadAccounts(keyword, role);
+                    },
+                    error: function (xhr) {
+                        alert("⚠️ Lỗi khi xóa: " + xhr.statusText);
+                    }
+                });
+            });
+
+            // Edit
+            $(document).on("click", ".btn-edit", function () {
+                const id = $(this).data("id");
+                window.location.href = `/AdminAccount/Update/${id}`;
+            });
+
+            // Load lần đầu
+            loadAccounts();
+        });
+    </script>
+
+}
+
+

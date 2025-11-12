@@ -1,0 +1,172 @@
+﻿@{
+    ViewData["Title"] = "Quản lý Lớp học";
+}
+
+<div class="container py-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="text-center text-primary mb-4">📘 Quản lý Lớp học</h2>
+
+        <!-- 🔍 Form tìm kiếm & lọc -->
+        <form id="searchForm" class="row g-3 mb-3 align-items-end">
+            <div class="col-md-4">
+                <input type="text" id="searchCode" class="form-control" placeholder="🔍 Nhập mã lớp hoặc tên môn học..." />
+            </div>
+
+            <div class="col-md-3">
+                <select id="subjectFilter" class="form-select">
+                    <option value="">📚 Tất cả môn học</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <button type="submit" class="btn btn-primary w-100">Tìm kiếm</button>
+            </div>
+        </form>
+
+        <div class="text-end mb-3">
+            <a href="/Class/Create" class="btn btn-success">➕ Thêm Lớp</a>
+            <a class="btn btn-outline-secondary" href="/Admin">
+                <i class="bi bi-arrow-left"></i> Quay lại
+            </a>
+        </div>
+
+        <table class="table table-bordered table-hover align-middle" id="classTable">
+            <thead class="table-dark text-center">
+                <tr>
+                    <th>Mã lớp</th>
+                    <th>Môn học</th>
+                    <th>Giáo viên</th>
+                    <th>Ngày bắt đầu</th>
+                    <th>Ngày kết thúc</th>
+                    <th>Ngày học 1</th>
+                    <th>Ngày học 2</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody id="classBody">
+                <tr>
+                    <td colspan="9" class="text-center text-muted">⏳ Đang tải dữ liệu...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div id="msgBox" class="mt-3 text-center"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            const apiBase = "https://localhost:7074/odata/ClassApi";
+            const subjectApi = "https://localhost:7074/odata/SubjectApi";
+
+            // 🔹 Load danh sách môn học
+            function loadSubjects() {
+                $.ajax({
+                    url: subjectApi,
+                    method: "GET",
+                    success: function (res) {
+                        const subjects = res.value || res;
+                        $("#subjectFilter").empty().append(`<option value="">📚 Tất cả môn học</option>`);
+
+                        subjects.forEach(sub => {
+                            $("#subjectFilter").append(`<option value="${sub.subjectId}">${sub.subjectName}</option>`);
+                        });
+                    },
+                    error: function (xhr) {
+                        console.error("❌ Lỗi tải danh sách môn học:", xhr.responseText);
+                    }
+                });
+            }
+
+            // 🔹 Load danh sách lớp học (dùng OData query)
+            function loadClasses(filter = "") {
+                $("#classBody").html(`<tr><td colspan='9' class='text-center text-muted'>⏳ Đang tải...</td></tr>`);
+
+                $.ajax({
+                    url: `${apiBase}${filter}`,
+                    method: "GET",
+                    success: function (res) {
+                        const data = res.value || res;
+                        if (!data || data.length === 0) {
+                            $("#classBody").html(`<tr><td colspan='9' class='text-center text-muted'>⚠ Không có lớp học nào.</td></tr>`);
+                            return;
+                        }
+
+                        let rows = "";
+                        data.forEach(cls => {
+                            const statusClass =
+                                cls.classStatus === "Open" ? "success"
+                                : cls.classStatus === "Closed" ? "secondary"
+                                : "danger";
+
+                            rows += `
+                                <tr>
+                                    <td>${cls.classCode}</td>
+                                    <td>${cls.subjectName || "—"}</td>
+                                    <td>${cls.teacherName || "—"}</td>
+                                    <td>${cls.startDate ? new Date(cls.startDate).toLocaleDateString("vi-VN") : ""}</td>
+                                    <td>${cls.endDate ? new Date(cls.endDate).toLocaleDateString("vi-VN") : ""}</td>
+                                    <td>${cls.daySlot1 || "—"}</td>
+                                    <td>${cls.daySlot2 || "—"}</td>
+                                    <td class="text-center"><span class="badge bg-${statusClass}">${cls.classStatus || "N/A"}</span></td>
+                                    <td class="text-center">
+                                        <a href="/Class/Update?id=${cls.classId}" class="btn btn-warning btn-sm">✏ Sửa</a>
+                                        <button class="btn btn-danger btn-sm btnDelete" data-id="${cls.classId}">🗑 Xóa</button>
+                                    </td>
+                                </tr>`;
+                        });
+
+                        $("#classBody").html(rows);
+                    },
+                    error: function () {
+                        $("#classBody").html(`<tr><td colspan='9' class='text-center text-danger'>❌ Lỗi tải dữ liệu.</td></tr>`);
+                    }
+                });
+            }
+
+            // 🔹 Tìm kiếm / lọc (dùng cú pháp OData)
+            $("#searchForm").on("submit", function (e) {
+                e.preventDefault();
+                const keyword = $("#searchCode").val().trim();
+                const subjectId = $("#subjectFilter").val();
+
+                let filter = "";
+
+                if (keyword && subjectId) {
+                    filter = `?$filter=(contains(ClassCode,'${keyword}') or contains(SubjectName,'${keyword}')) and SubjectId eq ${subjectId}`;
+                } else if (keyword) {
+                    filter = `?$filter=contains(ClassCode,'${keyword}') or contains(SubjectName,'${keyword}')`;
+                } else if (subjectId) {
+                    filter = `?$filter=SubjectId eq ${subjectId}`;
+                }
+
+                loadClasses(filter);
+            });
+
+            // 🔹 Xóa lớp học
+            $(document).on("click", ".btnDelete", function () {
+                const id = $(this).data("id");
+                if (!confirm("Bạn có chắc muốn xóa lớp học này không?")) return;
+
+                $.ajax({
+                    url: `${apiBase}(${id})`,
+                    method: "DELETE",
+                    success: function (res) {
+                        $("#msgBox").html(`<div class='alert alert-success mt-2'>✅ ${res.message}</div>`);
+                        loadClasses();
+                    },
+                    error: function () {
+                        $("#msgBox").html(`<div class='alert alert-danger mt-2'>❌ Lỗi khi xóa lớp học.</div>`);
+                    }
+                });
+            });
+
+            // 🚀 Load ban đầu
+            loadSubjects();
+            loadClasses();
+        });
+    </script>
+}
+

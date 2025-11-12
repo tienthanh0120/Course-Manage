@@ -1,0 +1,671 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\student\\classlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\student\\classlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\teacher\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\teachercotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\teachercotroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\teacher\\acceptclass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\teacher\\acceptclass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\teacher\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\teacher\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\admin\\subjects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\admin\\subjects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\adminaccount\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\adminaccount\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\class\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\class\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\classcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\class\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\class\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\controllers\\adminaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\controllers\\adminaccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\class\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\class\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\admin\\editsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\admin\\editsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\admin\\createsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\admin\\createsubject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\adminaccount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\adminaccount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\adminaccount\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\adminaccount\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\classdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\classdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\classsessionwithstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\classsessionwithstudentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\sessionextensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\sessionextensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\coursemanagermvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\coursemanagermvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\auth\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|c:\\users\\pc\\downloads\\coursemanagermvc\\coursemanagermvc\\pages\\admin\\subjects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7320E749-7319-4035-ADCC-58BE487388E9}|CourseManagerMVC\\CourseManagerMVC.csproj|solutionrelative:coursemanagermvc\\pages\\admin\\subjects.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Teacher\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\Dashboard.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Teacher\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T06:21:29.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T09:58:02.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Student\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Student\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Student\\Dashboard.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Student\\Dashboard.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAcwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T09:59:50.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:31:50.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:34:06.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:35:57.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TeacherCotroller.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\TeacherCotroller.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\TeacherCotroller.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\TeacherCotroller.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\TeacherCotroller.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAWwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:18:36.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassList.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Student\\ClassList.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Student\\ClassList.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Student\\ClassList.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Student\\ClassList.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T16:49:47.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AcceptClass.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\AcceptClass.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Teacher\\AcceptClass.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\AcceptClass.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Teacher\\AcceptClass.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T08:00:44.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Attendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\Attendance.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Teacher\\Attendance.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Teacher\\Attendance.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Teacher\\Attendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T15:24:06.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Subjects.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\Subjects.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Admin\\Subjects.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\Subjects.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Admin\\Subjects.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:55:11.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:43:52.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Update.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\AdminAccount\\Update.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Update.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\AdminAccount\\Update.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T02:40:45.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvyoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T03:22:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Update.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Class\\Update.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Update.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Class\\Update.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAGsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T03:48:01.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClassController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\ClassController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\ClassController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\ClassController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\ClassController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAowJgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:45:41.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Index.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Class\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Index.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Class\\Index.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwJkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T03:49:55.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminAccountController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AdminAccountController.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Controllers\\AdminAccountController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Controllers\\AdminAccountController.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Controllers\\AdminAccountController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwFcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:12:37.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Create.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Class\\Create.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Class\\Create.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Class\\Create.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwHQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T02:42:14.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditSubject.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\EditSubject.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Admin\\EditSubject.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\EditSubject.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Admin\\EditSubject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T06:22:10.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateSubject.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\CreateSubject.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Admin\\CreateSubject.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\CreateSubject.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Admin\\CreateSubject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T06:21:14.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:44:24.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Create.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\AdminAccount\\Create.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Create.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\AdminAccount\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-15T00:39:54.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Index.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\AdminAccount\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\AdminAccount\\Index.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\AdminAccount\\Index.cshtml",
+              "ViewState": "AgIAALwAAAAAAAAAAAAiwN8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T19:13:23.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Class.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\Class.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T03:46:08.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClassCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassCreateDto.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\ClassCreateDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassCreateDto.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\ClassCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:29:05.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassDto.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\ClassDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassDto.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\ClassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:04:42.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CourseManagerMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\CourseManagerMVC.csproj",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\CourseManagerMVC.csproj",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\CourseManagerMVC.csproj",
+              "RelativeToolTip": "CourseManagerMVC\\CourseManagerMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-19T20:59:16.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\SessionExtensions\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\SessionExtensions\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\SessionExtensions\\SessionExtensions.cs",
+              "RelativeToolTip": "CourseManagerMVC\\SessionExtensions\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T21:00:05.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ClassSessionWithStudentsDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassSessionWithStudentsDto.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\ClassSessionWithStudentsDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\ClassSessionWithStudentsDto.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\ClassSessionWithStudentsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T16:28:23.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Program.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Program.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvzcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:37:33.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-19T14:59:47.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Account.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:11:39.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SubjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\SubjectDto.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\SubjectDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\SubjectDto.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\SubjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T07:07:40.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\Subject.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:46:17.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "CourseManagerMVC\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:33:28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Auth\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Auth\\AccessDenied.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Auth\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T11:24:18.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvz8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T20:00:23.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Subjects.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Pages\\Admin\\Subjects.cshtml",
+              "RelativeDocumentMoniker": "CourseManagerMVC\\Pages\\Admin\\Subjects.cshtml",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\CourseManagerMVC\\CourseManagerMVC\\Pages\\Admin\\Subjects.cshtml",
+              "RelativeToolTip": "CourseManagerMVC\\Pages\\Admin\\Subjects.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T04:54:19.506Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

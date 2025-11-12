@@ -1,0 +1,121 @@
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\appsettings.Development.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\appsettings.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.exe
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.deps.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.runtimeconfig.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.pdb
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OData.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Core.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Edm.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.ModelBuilder.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Microsoft.Spatial.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.AssemblyReference.cache
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfoInputs.cache
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfo.cs
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.CoreCompileInputs.cache
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cache
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets.development.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets\msbuild.BookManagementAPI.Microsoft.AspNetCore.StaticWebAssets.props
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.BookManagementAPI.props
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BookManagementAPI.props
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BookManagementAPI.props
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\staticwebassets.pack.json
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\scopedcss\bundle\BookManagementAPI.styles.css
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookMana.527B3002.Up2Date
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\refint\BookManagementAPI.dll
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.pdb
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.genruntimeconfig.cache
+\\Mac\Home\Downloads\files-2\BookManagementAPI\obj\Debug\net8.0\ref\BookManagementAPI.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.staticwebassets.endpoints.json
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.exe
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.deps.json
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.runtimeconfig.json
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.pdb
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OData.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Core.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Edm.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.ModelBuilder.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Microsoft.Spatial.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PC\Downloads\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfo.cs
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\scopedcss\bundle\BookManagementAPI.styles.css
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookMana.527B3002.Up2Date
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.dll
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\refint\BookManagementAPI.dll
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.pdb
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.genruntimeconfig.cache
+C:\Users\PC\Downloads\BookManagementAPI\obj\Debug\net8.0\ref\BookManagementAPI.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.staticwebassets.endpoints.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.exe
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.deps.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.runtimeconfig.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\BookManagementAPI.pdb
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OData.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Core.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.Edm.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.OData.ModelBuilder.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Microsoft.Spatial.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.AssemblyInfo.cs
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.sourcelink.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\scopedcss\bundle\BookManagementAPI.styles.css
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookMana.527B3002.Up2Date
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\refint\BookManagementAPI.dll
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.pdb
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\BookManagementAPI.genruntimeconfig.cache
+C:\Users\PC\Downloads\SEP490\Project 232\BookManagementAPI\obj\Debug\net8.0\ref\BookManagementAPI.dll

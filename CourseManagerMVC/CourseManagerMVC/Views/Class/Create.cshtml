@@ -1,0 +1,167 @@
+﻿@model CourseManagerMVC.Models.ClassCreateDto
+@{
+    ViewData["Title"] = "Thêm lớp học";
+}
+
+<div class="container py-4">
+    <div class="card shadow-lg p-4">
+        <h2 class="mb-4 text-center text-primary">➕ Thêm lớp học</h2>
+
+        <div id="alertBox" class="alert d-none" role="alert"></div>
+
+        <form id="createClassForm">
+            <div class="mb-3">
+                <label asp-for="SubjectId" class="form-label">Môn học</label>
+                <select id="SubjectId" class="form-select">
+                    <option value="">📚 Đang tải môn học...</option>
+                </select>
+
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ClassCode" class="form-label">Mã lớp</label>
+                <input id="ClassCode" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Slot" class="form-label">Số slot</label>
+                <input id="Slot" class="form-control" type="number" min="0" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ClassEmpty" class="form-label">Số chỗ trống</label>
+                <input id="ClassEmpty" class="form-control" type="number" min="0" />
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="StartDate" class="form-label">Ngày bắt đầu</label>
+                    <input id="StartDate" class="form-control" type="date" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="EndDate" class="form-label">Ngày kết thúc</label>
+                    <input id="EndDate" class="form-control" type="date" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="StartTime" class="form-label">Giờ bắt đầu</label>
+                    <input id="StartTime" class="form-control" type="time" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="EndTime" class="form-label">Giờ kết thúc</label>
+                    <input id="EndTime" class="form-control" type="time" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DaySlot1" class="form-label">Ngày học 1</label>
+                    <select id="DaySlot1" class="form-select">
+                        <option value="">-- Chọn --</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="DaySlot2" class="form-label">Ngày học 2</label>
+                    <select id="DaySlot2" class="form-select">
+                        <option value="">-- Chọn --</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-between">
+                <a asp-action="Index" class="btn btn-secondary">⬅ Quay lại</a>
+                <button type="submit" class="btn btn-success">💾 Lưu</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const subjectApi = "https://localhost:7074/odata/SubjectApi";
+
+        // 🔹 Hàm load danh sách môn học
+        async function loadSubjects() {
+            const select = document.getElementById("SubjectId");
+            try {
+                const res = await fetch(subjectApi);
+                if (!res.ok) throw new Error(await res.text());
+                const data = await res.json();
+
+                const subjects = data.value || data;
+                select.innerHTML = `<option value="">-- Chọn môn học --</option>`;
+
+                subjects.forEach(s => {
+                    select.innerHTML += `<option value="${s.subjectId}">${s.subjectName}</option>`;
+                });
+            } catch (err) {
+                console.error("❌ Lỗi tải danh sách môn học:", err);
+                select.innerHTML = `<option value="">⚠ Lỗi tải môn học</option>`;
+            }
+        }
+
+        // 🚀 Gọi khi trang load
+        document.addEventListener("DOMContentLoaded", loadSubjects);
+
+        // 🔹 Sự kiện submit thêm lớp học
+        document.getElementById("createClassForm").addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const dto = {
+                SubjectId: parseInt(document.getElementById("SubjectId").value),
+                ClassCode: document.getElementById("ClassCode").value,
+                Slot: parseInt(document.getElementById("Slot").value),
+                ClassEmpty: parseInt(document.getElementById("ClassEmpty").value),
+                StartDate: document.getElementById("StartDate").value,
+                EndDate: document.getElementById("EndDate").value,
+                StartTime: document.getElementById("StartTime").value,
+                EndTime: document.getElementById("EndTime").value,
+                DaySlot1: document.getElementById("DaySlot1").value,
+                DaySlot2: document.getElementById("DaySlot2").value
+            };
+
+            const alertBox = document.getElementById("alertBox");
+            alertBox.classList.remove("d-none");
+
+            try {
+                const res = await fetch("https://localhost:7074/odata/ClassApi", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(dto)
+                });
+
+                if (res.ok) {
+                    alertBox.className = "alert alert-success";
+                    alertBox.textContent = "✅ Thêm lớp học thành công! Đang chuyển trang...";
+                    setTimeout(() => {
+                        window.location.href = '@Url.Action("Index", "Class")';
+                    }, 1500);
+                } else {
+                    const err = await res.text();
+                    alertBox.className = "alert alert-danger";
+                    alertBox.textContent = "❌ Lỗi khi thêm lớp học: " + err;
+                }
+            } catch (error) {
+                alertBox.className = "alert alert-danger";
+                alertBox.textContent = "⚠ Lỗi kết nối API: " + error;
+            }
+        });
+    </script>
+}
+

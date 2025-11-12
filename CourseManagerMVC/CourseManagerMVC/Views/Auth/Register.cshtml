@@ -1,0 +1,58 @@
+﻿@model CourseManagerMVC.Models.Account
+
+@{
+    ViewData["Title"] = "Đăng ký tài khoản";
+}
+
+<div class="container py-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="mb-4 text-center text-primary">📝 Đăng ký tài khoản</h2>
+
+        <form asp-action="Register" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label asp-for="UserName" class="form-label"></label>
+                <input asp-for="UserName" class="form-control" placeholder="Nhập họ tên" />
+                <span asp-validation-for="UserName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="AccountName" class="form-label"></label>
+                <input asp-for="AccountName" class="form-control" placeholder="Nhập tên đăng nhập" />
+                <span asp-validation-for="AccountName" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="AccountPassword" class="form-label"></label>
+                <input asp-for="AccountPassword" type="password" class="form-control" placeholder="Nhập mật khẩu" />
+                <span asp-validation-for="AccountPassword" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="UserPhone" class="form-label"></label>
+                <input asp-for="UserPhone" class="form-control" placeholder="Số điện thoại" />
+                <span asp-validation-for="UserPhone" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Dob" class="form-label"></label>
+                <input asp-for="Dob" type="date" class="form-control" />
+                <span asp-validation-for="Dob" class="text-danger"></span>
+            </div>
+
+
+            <button type="submit" class="btn btn-success w-100">Đăng ký</button>
+
+            <div class="text-center mt-3">
+                <a asp-action="Login" class="text-decoration-none">🔑 Đã có tài khoản? Đăng nhập</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

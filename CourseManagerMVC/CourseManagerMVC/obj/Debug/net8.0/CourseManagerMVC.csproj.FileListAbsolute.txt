@@ -1,0 +1,67 @@
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\appsettings.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.staticwebassets.runtime.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.staticwebassets.endpoints.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.exe
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.deps.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.runtimeconfig.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.dll
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.pdb
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.AssemblyInfo.cs
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.RazorAssemblyInfo.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.RazorAssemblyInfo.cs
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\bundle\CourseManagerMVC.styles.css
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\projectbundle\CourseManagerMVC.bundle.scp.css
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.dll
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\refint\CourseManagerMVC.dll
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.pdb
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.genruntimeconfig.cache
+C:\Users\PC\Downloads\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\ref\CourseManagerMVC.dll
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\appsettings.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.staticwebassets.endpoints.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.staticwebassets.runtime.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.exe
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.deps.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.runtimeconfig.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.dll
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\bin\Debug\net8.0\CourseManagerMVC.pdb
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.AssemblyInfo.cs
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.RazorAssemblyInfo.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.RazorAssemblyInfo.cs
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.sourcelink.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\bundle\CourseManagerMVC.styles.css
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\scopedcss\projectbundle\CourseManagerMVC.bundle.scp.css
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.dll
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\refint\CourseManagerMVC.dll
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.pdb
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\CourseManagerMVC.genruntimeconfig.cache
+C:\Users\PC\Downloads\SEP490\Project 232\CourseManagerMVC\CourseManagerMVC\obj\Debug\net8.0\ref\CourseManagerMVC.dll

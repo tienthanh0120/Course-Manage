@@ -1,0 +1,197 @@
+﻿
+@{
+    ViewData["Title"] = "Cập nhật lớp học";
+    var classId = ViewBag.ClassId; // Controller gửi ID qua ViewBag
+}
+
+<div class="container py-4">
+    <div class="card shadow-lg p-4 border-0 rounded-4">
+        <h2 class="mb-4 text-center text-warning">✏ Cập nhật lớp học</h2>
+
+        <div id="messageBox" class="alert text-center d-none"></div>
+
+        <form id="updateClassForm">
+            <input type="hidden" id="ClassId" value="@classId" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Môn học</label>
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Môn học</label>
+                    <select id="SubjectId" class="form-select">
+                        <option value="">-- Đang tải môn học --</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Mã lớp</label>
+                <input id="ClassCode" class="form-control" />
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Số slot</label>
+                    <input id="Slot" type="number" min="0" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Số chỗ trống</label>
+                    <input id="ClassEmpty" type="number" min="0" class="form-control" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày bắt đầu</label>
+                    <input id="StartDate" type="date" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày kết thúc</label>
+                    <input id="EndDate" type="date" class="form-control" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Giờ bắt đầu</label>
+                    <input id="StartTime" type="time" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Giờ kết thúc</label>
+                    <input id="EndTime" type="time" class="form-control" />
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày học 1</label>
+                    <select id="DaySlot1" class="form-select">
+                        <option value="">-- Chọn --</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label class="form-label fw-bold">Ngày học 2</label>
+                    <select id="DaySlot2" class="form-select">
+                        <option value="">-- Chọn --</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary px-4 me-2">💾 Lưu thay đổi</button>
+                <a href="/Class" class="btn btn-secondary px-4">⬅ Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function() {
+            const classId = $("#ClassId").val();
+            const messageBox = $("#messageBox");
+
+            // 🔹 Base URL backend (thay bằng domain/IP thật nếu không localhost)
+            const apiBase = "https://localhost:7074/odata";
+
+            // 🔹 Load danh sách môn học
+            async function loadSubjects(selectedId = null) {
+                const select = $("#SubjectId");
+                select.empty().append('<option value="">-- Đang tải môn học --</option>');
+
+                try {
+                    const res = await fetch(`${apiBase}/SubjectApi`);
+                    if (!res.ok) throw new Error(await res.text());
+                    const data = await res.json();
+                    const subjects = data.value || data;
+
+                    select.empty().append('<option value="">-- Chọn môn học --</option>');
+                    subjects.forEach(s => {
+                        const option = $('<option>').val(s.subjectId).text(s.subjectName);
+                        if (selectedId && selectedId == s.subjectId) option.prop("selected", true);
+                        select.append(option);
+                    });
+                } catch (err) {
+                    console.error("❌ Lỗi tải danh sách môn học:", err);
+                    select.empty().append('<option value="">⚠ Lỗi tải môn học</option>');
+                }
+            }
+
+            // 🔹 Load dữ liệu lớp
+            async function loadClassData() {
+                try {
+                    const res = await fetch(`${apiBase}/ClassApi/${classId}`);
+                    if (!res.ok) throw new Error(await res.text());
+                    const cls = await res.json();
+
+                    $("#ClassCode").val(cls.classCode);
+                    $("#Slot").val(cls.slot);
+                    $("#ClassEmpty").val(cls.classEmpty || 0);
+                    $("#StartDate").val(cls.startDate ? cls.startDate.split('T')[0] : '');
+                    $("#EndDate").val(cls.endDate ? cls.endDate.split('T')[0] : '');
+                    $("#StartTime").val(cls.startTime ? cls.startTime.substring(0,5) : '');
+                    $("#EndTime").val(cls.endTime ? cls.endTime.substring(0,5) : '');
+                    $("#DaySlot1").val(cls.daySlot1 || '');
+                    $("#DaySlot2").val(cls.daySlot2 || '');
+
+                    // 🔹 Load môn học và chọn môn hiện tại
+                    await loadSubjects(cls.subjectId);
+                } catch (err) {
+                    alert("⚠️ Không tải được dữ liệu lớp! " + err);
+                }
+            }
+
+            // 🔹 Update lớp
+            $("#updateClassForm").on("submit", async function(e){
+                e.preventDefault();
+                const dto = {
+                    classId: parseInt(classId),
+                    classCode: $("#ClassCode").val().trim(),
+                    subjectId: parseInt($("#SubjectId").val()),
+                    slot: parseInt($("#Slot").val()),
+                    classEmpty: parseInt($("#ClassEmpty").val()) || 0,
+                    startDate: $("#StartDate").val(),
+                    endDate: $("#EndDate").val(),
+                    startTime: $("#StartTime").val(),
+                    endTime: $("#EndTime").val(),
+                    daySlot1: $("#DaySlot1").val(),
+                    daySlot2: $("#DaySlot2").val()
+                };
+
+                try {
+                    const res = await fetch(`${apiBase}/ClassApi/${classId}`, {
+                        method: "PUT",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(dto)
+                    });
+                    if (!res.ok) throw new Error(await res.text());
+
+                    messageBox.removeClass("d-none alert-danger")
+                              .addClass("alert alert-success")
+                              .text("✅ Cập nhật thành công!");
+                    setTimeout(() => window.location.href="/Class", 1500);
+                } catch (err) {
+                    messageBox.removeClass("d-none alert-success")
+                              .addClass("alert alert-danger")
+                              .text("❌ Lỗi khi cập nhật! " + err);
+                }
+            });
+
+            // 🚀 Load ban đầu
+            loadClassData();
+        });
+    </script>
+}

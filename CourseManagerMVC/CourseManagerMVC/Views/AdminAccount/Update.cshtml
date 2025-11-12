@@ -1,0 +1,121 @@
+﻿@{
+    ViewData["Title"] = "Cập nhật Tài khoản";
+    var accountId = ViewBag.AccountId; // Controller phải gửi ID qua ViewBag
+}
+
+<div class="container py-5">
+    <div class="card shadow-lg p-4 border-0 rounded-4">
+        <h2 class="mb-4 text-center text-primary fw-bold">✏️ Cập nhật Tài khoản</h2>
+
+        <div id="messageBox" class="alert text-center d-none"></div>
+
+        <form id="updateAccountForm">
+            <input type="hidden" id="AccountId" value="@accountId" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Tên đăng nhập</label>
+                <input id="AccountName" class="form-control" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Họ tên</label>
+                <input id="UserName" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Số điện thoại</label>
+                <input id="UserPhone" class="form-control" pattern="[0-9]{10}" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Ngày sinh</label>
+                <input id="Dob" type="date" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Vai trò</label>
+                <select id="UserRole" class="form-select">
+                    <option value="2">Giáo viên</option>
+                    <option value="3">Học sinh</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-bold">Trạng thái</label>
+                <select id="Status" class="form-select">
+                    <option value="0">Hoạt động</option>
+                    <option value="1">Không hoạt động</option>
+                </select>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary px-4 me-2">💾 Lưu thay đổi</button>
+                <a href="/AdminAccount" class="btn btn-secondary px-4">⬅️ Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+                       $(document).ready(function() {
+            const accountId = $("#AccountId").val();
+            const messageBox = $("#messageBox");
+
+            // Load dữ liệu từ API bình thường (không phải OData)
+                    // GET account
+        $.ajax({
+            url: `https://localhost:7074/odata/AccountApi/${accountId}`,
+            type: "GET",
+            contentType: "application/json",
+            success: function(account) {
+                $("#AccountName").val(account.accountName);
+                $("#UserName").val(account.userName);
+                $("#UserPhone").val(account.userPhone);
+                $("#Dob").val(account.dob ? new Date(account.dob).toISOString().substring(0,10) : "");
+                $("#UserRole").val(account.userRole);
+                $("#Status").val(account.status);
+            },
+            error: function(xhr) {
+                alert("⚠️ Không tải được dữ liệu tài khoản! " + xhr.responseText);
+            }
+        });
+
+        // PUT account
+        $("#updateAccountForm").on("submit", function(e){
+            e.preventDefault();
+
+            const account = {
+                accountId: parseInt(accountId),
+                accountName: $("#AccountName").val().trim(),
+                userName: $("#UserName").val().trim(),
+                userPhone: $("#UserPhone").val().trim(),
+                dob: $("#Dob").val() || null,
+                userRole: parseInt($("#UserRole").val()),
+                status: parseInt($("#Status").val())
+            };
+
+            $.ajax({
+                url: `https://localhost:7074/odata/AccountApi/${accountId}`,
+                type: "PUT",
+                contentType: "application/json",
+                data: JSON.stringify(account),
+                success: function() {
+                    messageBox.removeClass("d-none alert-danger")
+                              .addClass("alert alert-success")
+                              .text("✅ Cập nhật thành công!");
+                    setTimeout(()=> window.location.href="/AdminAccount", 1500);
+                },
+                error: function(xhr) {
+                    messageBox.removeClass("d-none alert-success")
+                              .addClass("alert alert-danger")
+                              .text("❌ Lỗi khi cập nhật! " + xhr.responseText);
+                }
+            });
+        });
+
+            });
+      
+
+    </script>
+}

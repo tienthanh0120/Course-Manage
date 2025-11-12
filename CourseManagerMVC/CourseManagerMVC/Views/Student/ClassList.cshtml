@@ -1,0 +1,111 @@
+﻿<h2>📚 Danh sách lớp chưa tham gia</h2>
+
+<div id="alertContainer"></div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Mã lớp</th>
+            <th>Môn học</th>
+            <th>Giáo viên</th>
+            <th>Số slot</th>
+            <th>Còn trống</th>
+            <th>Ngày bắt đầu</th>
+            <th>Ngày kết thúc</th>
+            <th>Giờ học</th>
+            <th>Ngày học 1</th>
+            <th>Ngày học 2</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody id="notEnrolledTableBody">
+        <tr><td colspan="11">Đang tải...</td></tr>
+    </tbody>
+</table>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(function() {
+            const studentId = @ViewBag.StudentId;
+            const apiBase = 'https://localhost:7074/odata/student';
+            const apiUrl = `${apiBase}/not-enrolled-classes?studentId=${studentId}`;
+
+            function parseDate(d) {
+                if(!d) return '';
+                const dt = new Date(d);
+                if(isNaN(dt)) return '';
+                return dt.toLocaleDateString('vi-VN');
+            }
+
+            function parseTime(t) {
+                if(!t) return '';
+                return t; // API trả về "HH:mm:ss", giữ nguyên hoặc custom format nếu muốn
+            }
+
+            function showAlert(message, type = 'success') {
+                const html = `<div class="alert alert-${type}">${message}</div>`;
+                $('#alertContainer').html(html);
+                setTimeout(() => $('#alertContainer').html(''), 3000);
+            }
+
+            function loadNotEnrolledClasses() {
+                $.getJSON(apiUrl)
+                .done(data => {
+                    if(!Array.isArray(data) || !data.length) {
+                        $('#notEnrolledTableBody').html('<tr><td colspan="11">Không có lớp nào</td></tr>');
+                        return;
+                    }
+
+                    const html = data.map(c => {
+                        const subject = c.subject || {};
+                        const teacherName = c.teacherAssignments && c.teacherAssignments.length
+                            ? c.teacherAssignments.map(t => t.teacherName).join(', ')
+                            : '';
+                        return `<tr>
+                            <td>${c.classCode || ''}</td>
+                            <td>${subject.subjectName || ''}</td>
+                            <td>${teacherName}</td>
+                            <td>${c.slot || ''}</td>
+                            <td>${c.classEmpty || ''}</td>
+                            <td>${parseDate(c.startDate)}</td>
+                            <td>${parseDate(c.endDate)}</td>
+                            <td>${parseTime(c.startTime)} - ${parseTime(c.endTime)}</td>
+                            <td>${c.daySlot1 || ''}</td>
+                            <td>${c.daySlot2 || ''}</td>
+                            <td>
+                                <button class="btn btn-success enrollBtn" data-classid="${c.classId}">➕ Tham gia</button>
+                            </td>
+                        </tr>`;
+                    }).join('');
+
+                    $('#notEnrolledTableBody').html(html);
+                })
+                .fail(() => {
+                    $('#notEnrolledTableBody').html('<tr><td colspan="11" class="text-danger">❌ Lỗi tải dữ liệu</td></tr>');
+                });
+            }
+
+            // Xử lý enroll
+            $(document).on('click', '.enrollBtn', function() {
+                const classId = $(this).data('classid');
+                $.ajax({
+                    url: `${apiBase}/enroll`,
+                    method: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify({ studentId: studentId, classId: classId }),
+                    success: function(res) {
+                        showAlert(res.message, 'success');
+                        loadNotEnrolledClasses(); // reload danh sách
+                    },
+                    error: function(xhr) {
+                        const msg = xhr.responseJSON?.message || 'Lỗi enroll';
+                        showAlert(msg, 'danger');
+                    }
+                });
+            });
+
+            loadNotEnrolledClasses();
+        });
+    </script>
+}

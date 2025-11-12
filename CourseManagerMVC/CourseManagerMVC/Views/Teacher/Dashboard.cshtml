@@ -1,0 +1,178 @@
+﻿@{
+    ViewData["Title"] = "Teacher Dashboard";
+    var teacherId = ViewBag.TeacherId ?? 0;
+}
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>🎓 Teacher Dashboard</h2>
+        <div>
+            <button class="btn btn-warning btn-sm" data-bs-toggle="modal" data-bs-target="#changePasswordModal">🔑 Đổi mật khẩu</button>
+            <a class="btn btn-danger" asp-controller="Auth" asp-action="Logout">🚪 Logout</a>
+        </div>
+    </div>
+
+    <div id="teacherInfo" class="alert alert-info">
+        Đang tải thông tin giáo viên...
+    </div>
+
+    <div class="mb-3">
+        <button class="btn btn-success btn-sm" id="acceptClassBtn">➕ Nhận lớp</button>
+    </div>
+
+    <h4>📘 Các lớp đang dạy</h4>
+    <ul class="list-group mb-4" id="classList">
+        <li class="list-group-item">Đang tải danh sách lớp...</li>
+    </ul>
+
+    <h4>📅 Lịch dạy</h4>
+    <ul class="list-group" id="scheduleList">
+        <li class="list-group-item">Đang tải lịch dạy...</li>
+    </ul>
+</div>
+
+<!-- Modal đổi mật khẩu -->
+<div class="modal fade" id="changePasswordModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Đổi mật khẩu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="changePasswordMsg"></div>
+                <div class="mb-3">
+                    <label>Mật khẩu cũ</label>
+                    <input type="password" id="oldPassword" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                    <label>Mật khẩu mới</label>
+                    <input type="password" id="newPassword" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                    <label>Xác nhận mật khẩu mới</label>
+                    <input type="password" id="confirmPassword" class="form-control" required />
+                </div>
+                <button id="changePasswordBtn" class="btn btn-primary w-100">Đổi mật khẩu</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            const teacherId = @teacherId;
+            const apiDashboardUrl = 'https://localhost:7074/odata/TeacherApi';
+            const apiAuthUrl = 'https://localhost:7074/api/AuthApi';
+
+            if (teacherId === 0) {
+                $('#teacherInfo').html('Không tìm thấy thông tin giáo viên trong session.');
+                return;
+            }
+
+            // Load dashboard
+            function loadDashboard() {
+                $.get(`${apiDashboardUrl}/dashboard/${teacherId}`)
+                .done(function (data) {
+                    const teacher = data?.teacher;
+                    const totalClasses = data?.totalClasses ?? 0;
+                    const upcomingClasses = data?.upcomingClasses || [];
+
+                    if (teacher) {
+                        $('#teacherInfo').html(`
+                            👤 Xin chào <strong>${teacher.userName || 'Chưa có tên'}</strong> (SĐT: ${teacher.userPhone || '-'})<br>
+                            📚 Tổng số lớp: <strong>${totalClasses}</strong>
+                        `);
+
+                        if (upcomingClasses.length > 0) {
+                            const classHtml = upcomingClasses.map(cls => `
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <strong>${cls.classCode}</strong> - ${cls.subjectName || ''}<br>
+                                        Từ: ${cls.startDate ? new Date(cls.startDate).toLocaleDateString() : ''} → ${cls.endDate ? new Date(cls.endDate).toLocaleDateString() : ''}
+                                    </div>
+                                    <div class="btn-group">
+                                        <a class="btn btn-primary btn-sm" href="/Class/Detail/${cls.classId}">🔍 Xem lớp</a>
+                                        <a class="btn btn-warning btn-sm" href="/Teacher/Attendance/${cls.classId}">📝 Điểm danh</a>
+                                    </div>
+                                </li>
+                            `).join('');
+                            $('#classList').html(classHtml);
+
+                            const scheduleHtml = upcomingClasses.map(cls => `
+                                <li class="list-group-item">
+                                    📘 <strong>${cls.classCode}</strong> - ${cls.subjectName || ''}<br>
+                                    📅 Thứ: ${[cls.daySlot1, cls.daySlot2].filter(d => d).join(", ")}<br>
+                                    🕒 ${cls.startTime || ''} - ${cls.endTime || ''}
+                                </li>
+                            `).join('');
+                            $('#scheduleList').html(scheduleHtml);
+
+                        } else {
+                            $('#classList').html('<li class="list-group-item text-muted">Không có lớp nào</li>');
+                            $('#scheduleList').html('<li class="list-group-item text-muted">Chưa có lịch</li>');
+                        }
+                    } else {
+                        $('#teacherInfo').html('Không tìm thấy thông tin giáo viên.');
+                    }
+                })
+                .fail(function () {
+                    $('#teacherInfo').html('❌ Lỗi tải thông tin giáo viên.');
+                    $('#classList').html('<li class="list-group-item text-danger">Lỗi tải danh sách lớp</li>');
+                    $('#scheduleList').html('<li class="list-group-item text-danger">Lỗi tải lịch dạy</li>');
+                });
+            }
+
+            // Accept class button
+            $('#acceptClassBtn').click(function () {
+                window.location.href = `/Teacher/AcceptClass/${teacherId}`;
+            });
+
+            loadDashboard();
+
+            // --- AJAX đổi mật khẩu ---
+            $('#changePasswordBtn').click(function () {
+                const oldPassword = $('#oldPassword').val();
+                const newPassword = $('#newPassword').val();
+                const confirmPassword = $('#confirmPassword').val();
+
+                if (!oldPassword || !newPassword || !confirmPassword) {
+                    $('#changePasswordMsg').html('<div class="alert alert-danger">Vui lòng điền đầy đủ thông tin</div>');
+                    return;
+                }
+
+                if (newPassword !== confirmPassword) {
+                    $('#changePasswordMsg').html('<div class="alert alert-danger">Mật khẩu mới không khớp</div>');
+                    return;
+                }
+
+                const data = {
+                    accountId: teacherId,
+                    oldPassword: oldPassword,
+                    newPassword: newPassword
+                };
+
+                $.ajax({
+                    url: `${apiAuthUrl}/change-password`,
+                    type: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify(data),
+                    success: function (res) {
+                        $('#changePasswordMsg').html('<div class="alert alert-success">' + res.message + '</div>');
+                        $('#oldPassword, #newPassword, #confirmPassword').val('');
+                    },
+                    error: function (xhr) {
+                        let msg = "Đổi mật khẩu thất bại";
+                        try {
+                            const res = JSON.parse(xhr.responseText);
+                            if (res.message) msg = res.message;
+                        } catch {}
+                        $('#changePasswordMsg').html('<div class="alert alert-danger">' + msg + '</div>');
+                    }
+                });
+            });
+        });
+    </script>
+}
